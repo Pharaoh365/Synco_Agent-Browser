@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes aurora-move {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes mesh-move {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
+
+@keyframes ocean-wave {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.bg-aurora {
+  background: linear-gradient(-45deg, #4f46e5, #ec4899, #06b6d4, #10b981);
+  background-size: 400% 400%;
+  animation: aurora-move 15s ease infinite;
+}
+
+.bg-mesh {
+  background-color: #ff99ee;
+  background-image: radial-gradient(at 40% 20%, #ff99ee 0px, transparent 50%),
+                    radial-gradient(at 80% 0%, #0055ff 0px, transparent 50%),
+                    radial-gradient(at 0% 50%, #ff0000 0px, transparent 50%);
+  background-size: 200% 200%;
+  animation: mesh-move 20s ease infinite;
+}
+
+.bg-ocean {
+  background: linear-gradient(120deg, #0284c7, #0ea5e9, #38bdf8, #0369a1);
+  background-size: 300% 300%;
+  animation: ocean-wave 12s ease-in-out infinite;
+}
+
+.bg-cyberpunk {
+  background: linear-gradient(45deg, #facc15, #f43f5e, #8b5cf6, #0ea5e9);
+  background-size: 400% 400%;
+  animation: aurora-move 10s ease infinite;
+}

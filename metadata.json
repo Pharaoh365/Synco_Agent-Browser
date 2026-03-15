@@ -1,0 +1,5 @@
+{
+  "name": "OpenClaw Browser",
+  "description": "A proactive, agentic AI browser interface with voice activity detection, interruptible TTS, and privacy features.",
+  "requestFramePermissions": ["microphone"]
+}
